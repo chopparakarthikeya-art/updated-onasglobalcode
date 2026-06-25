@@ -229,12 +229,12 @@ export default function ContactUs() {
             </Typography>
             <Typography variant="subtitle1" sx={{ mb: 1 }}>
               <strong>Call Us:</strong>{' '}
-              <a href="tel:+91-9281506440" style={{ textDecoration: 'none', color: '#4fc3f7' }}>
-                +91-928 150 6440 & 441
+              <a href="tel:+1 740-730-9941 & +1 409-777-0695" style={{ textDecoration: 'none', color: '#4fc3f7' }}>
+                +1  740-730-9941 & +1 409-777-0695 
               </a>{' '}
               &{' '}
               <a href="tel:+16073262406" style={{ textDecoration: 'none', color: '#4fc3f7' }}>
-                +1 607-326-2406
+                91-928 150 6440 & 441
               </a>
             </Typography>
             <Typography variant="subtitle1">

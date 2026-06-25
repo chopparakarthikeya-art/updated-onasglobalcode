@@ -108,8 +108,8 @@ export default function Header() {
         justifyContent: 'center',
         alignItems: 'center',
         flexWrap: 'wrap',
-        gap: { xs: 1.5, sm: 3, md: 1 },
-        px: { xs: 2, sm: 4, md: 0, lg: 4, xl: 10, xxl: 14 },
+        gap: { xs: 1.5, sm: 3, md: 0.5 },
+        px: { xs: 2, sm: 4, md: 0, lg: 0.5, xl: 10, xxl: 14 },
         py: { xs: 1, sm: 1.2, md: 0, lg: 1, xl: 1.25, xxl: 2 },
         height: { lg: 64, xl: 64, xxl: 72 },
         
@@ -149,9 +149,24 @@ export default function Header() {
           fontSize: '15px',
           display: "flex",
           alignItems: "center",
-          gap: 2,
+          gap: 1.5,
               fontFamily: "Poppins, Montserrat, sans-serif",
-        }}>
+        }}> <MuiLink
+            href="tel:  +1 740-730-9941"
+            href="tel:  +1 409 -777- 0695 "
+
+            underline="none"
+            color="inherit"
+            sx={{
+              fontSize: '15px',
+              display: "flex",  
+              alignItems: "center",
+              gap: 0.1,
+                   fontFamily: "Poppins, Montserrat, sans-serif",
+            }}
+          >
+            <PhoneIcon fontSize="small" /> +1 740-730-9941  +1 409 -777- 0695 
+          </MuiLink>
           <MuiLink
             href="tel:+91-9281506440"
             underline="none"
@@ -159,26 +174,13 @@ export default function Header() {
             sx={{
               display: "flex",
               alignItems: "center",
-              gap: 0.5,
+              gap: 1,
                   fontFamily: "Poppins, Montserrat, sans-serif",
             }}
           >
             <PhoneIcon fontSize="small" /> 91-928 150 6440 & 44 1
-          </MuiLink>&nbsp; &amp;&nbsp;
-          <MuiLink
-            href="tel:+16073262406"
-            underline="none"
-            color="inherit"
-            sx={{
-              fontSize: '15px',
-              display: "flex",  
-              alignItems: "center",
-              gap: 0.5,
-                   fontFamily: "Poppins, Montserrat, sans-serif",
-            }}
-          >
-            <PhoneIcon fontSize="small" /> +1 607-326-2406
           </MuiLink>
+         
         </Box>
       </Box>
 
@@ -192,6 +194,14 @@ export default function Header() {
         }}
       >
         <PhoneIcon fontSize="small" />
+         <MuiLink
+          href="tel:+16073262406"
+          underline="none"
+          color="inherit"
+          sx={{ fontFamily: "Poppins, Montserrat, sans-serif", }}
+        >
+         +1 740-730-9941  +1 409 -777- 0695 
+        </MuiLink><PhoneIcon fontSize="small" />
         <MuiLink
           href="tel:+919281506440"
           underline="none"
@@ -199,15 +209,8 @@ export default function Header() {
           sx={{       fontFamily: "Poppins, Montserrat, sans-serif", }}
         >
           +91-9281506440
-        </MuiLink> &nbsp;&amp;&nbsp;
-        <MuiLink
-          href="tel:+16073262406"
-          underline="none"
-          color="inherit"
-          sx={{ fontFamily: "'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif" }}
-        >
-          +1 607 326 2406
-        </MuiLink>
+        </MuiLink> &nbsp;&amp;&nbsp; 441
+       
       </Box>
 
       {/* Desktop: Socials + Buttons */}

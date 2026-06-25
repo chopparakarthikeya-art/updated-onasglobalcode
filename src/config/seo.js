@@ -16057,7 +16057,7 @@ export const SEO = {
     '/staffing/submit-a-vacancy/request-a-call-back/': {
         title: 'Request a Call Back | ONAS Global Services',
         description: 'Submit your vacancy request and get a call back from ONAS staffing team.',
-        keywords: 'Staffing, ONAS, Vacancy, Request Callback, IT Staffing, Recruitment',
+        keywords: ', ONAS, Vacancy, Request Callback, IT Staffing, Recruitment',
     },
 
     '/staffing/it-consulting': {
@@ -16069,7 +16069,7 @@ export const SEO = {
     '/staffing/professional-services': {
         title: 'Professional Staffing Services | ONAS Global Services',
         description: 'ONAS professional staffing solutions including managed IT, staff augmentation, temporary & permanent hiring, contract-to-hire, remote & offshore staffing, RPO, BPO, technical support, and recruiter services.',
-        keywords: 'Staffing Services, ONAS, IT Services, Managed IT, Staff Augmentation, Temporary Staffing, Permanent Staffing, Contract-to-Hire, Remote Staffing, Offshore Staffing, RPO, BPO, Technical Support',
+        keywords: ' Services, ONAS, IT Services, Managed IT, Staff Augmentation, Temporary Staffing, Permanent Staffing, Contract-to-Hire, Remote Staffing, Offshore Staffing, RPO, BPO, Technical Support',
     },
 
 

@@ -541,7 +541,7 @@ export default function MainFooter() {
                       91-928 150 6441
                     </MuiLink>
                     <MuiLink
-                      href="tel:+16073262406"
+                      href="tel:+17407309941"
                       sx={{
                         color: 'white',
                         fontWeight: 500,
@@ -551,7 +551,9 @@ export default function MainFooter() {
                         '&:hover': { color: '#64B5F6' }
                       }}
                     >
-                      +1 607-326-2406
+                      +1 740-730-9941<br/>
+                      +1 409-777-0695
+                      
                     </MuiLink>
                   </Stack>
                 </Box>
