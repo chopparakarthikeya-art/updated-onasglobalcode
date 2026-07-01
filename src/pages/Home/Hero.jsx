@@ -186,7 +186,7 @@ const Hero = forwardRef((props, ref) => {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        py: { xs: 4, md: 6 },
+        py: { xs: 20, md: 6 },
         fontFamily: 'sans-serif',
       }}
     >
@@ -221,7 +221,7 @@ const Hero = forwardRef((props, ref) => {
         </video>
       </Box>
 
-      <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 1 }}>
+      <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 1}}>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -231,7 +231,7 @@ const Hero = forwardRef((props, ref) => {
           <Box
             sx={{
               position: 'absolute',
-              top: { xs: -15, md: -31 },
+              top: { xs: -25, md: -31 },
               right: { xs: 0, md: 0 },
               transform: 'rotate(5deg)',
               zIndex: 10,
@@ -268,6 +268,7 @@ const Hero = forwardRef((props, ref) => {
               fontWeight: 700,
               lineHeight: 1.2,
               mb: 0.5,
+         
               textShadow: '0 2px 8px rgba(0,0,0,0.4)',
             }}
           >

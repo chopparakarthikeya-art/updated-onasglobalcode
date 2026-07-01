@@ -231,7 +231,7 @@ export default function Header() {
           <FacebookIcon fontSize="small" />
         </MuiLink>
         <MuiLink
-          href="https://www.instagram.com/onasglobalservices?igsh=aXVmdjVjdWVqcXE4"
+          href="https://www.instagram.com/onasconsultingservices/"
           target="_blank"
           rel="noopener"
           color="inherit"
@@ -662,7 +662,7 @@ export default function Header() {
             <FacebookIcon />
           </MuiLink>
           <MuiLink
-            href="https://www.instagram.com/onasglobalservices?igsh=aXVmdjVjdWVqcXE4"
+            href="https://www.instagram.com/onasconsultingservices/"
             target="_blank"
             rel="noopener"
             color="inherit"

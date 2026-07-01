@@ -476,7 +476,7 @@ const NetSuite = () => {
                 "https://www.linkedin.com/company/onas-consulting-services",
                 "https://x.com/ONAS261679",
                 "https://www.facebook.com/people/ONAS-Global-Services-Pvt-Ltd/61581619530716/",
-                "https://www.instagram.com/onasglobalservices/?igsh=aXVmdjVjdWVqcXE4#",
+                "https://www.instagram.com/onasconsultingservices/",
                 "https://www.youtube.com/@onasglobalservices"
               ]
             },
